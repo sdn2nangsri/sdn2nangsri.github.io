@@ -48,7 +48,7 @@ album: Acara Sekolah
 foto: hari-pahlawan.png
 tanggal: 2026-11-10
 ---
-judul: BIAS Dt-Td
+judul: Bias Dt-Td
 album: Acara Sekolah
 foto: bias-2nsr.png
 tanggal: 2026-11-05
