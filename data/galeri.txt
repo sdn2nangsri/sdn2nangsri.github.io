@@ -58,7 +58,7 @@ album: Acara Sekolah
 foto: semarak.png
 tanggal: 2026-08-17
 ---
-judul: Upacara Bendera Hari Senin
+judul: Upacara Bendera Tiap Hari Senin
 album: Kegiatan Rutin
 foto: upacara-joko.png
 tanggal: 2026-10-05
