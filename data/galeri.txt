@@ -62,3 +62,8 @@ judul: Upacara Bendera Tiap Hari Senin
 album: Kegiatan Rutin
 foto: upacara-joko.png
 tanggal: 2026-10-05
+---
+judul: Upacara Bendera Sumpah Pemuda
+album: Acara Sekolah
+foto: sumpah-edw.png
+tanggal: 2026-10-28
