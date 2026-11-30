@@ -42,3 +42,8 @@ judul: Pentas Seni Akhir Tahun
 album: Acara Sekolah
 foto: pentas.svg
 tanggal: 2025-06-20
+---
+judul: Upacara Hari Pahlawan
+album: Acara Sekolah
+foto: hari-pahlawan.png
+tanggal: 2026-11-10
