@@ -67,3 +67,8 @@ judul: Upacara Bendera Hari Sumpah Pemuda
 album: Acara Sekolah
 foto: sumpah-edw.png
 tanggal: 2026-10-28
+---
+judul: Perpustakaan Keliling Pemda Klaten
+album: Acara Sekolah
+foto: perpus-3nov.png
+tanggal: 2026-11-03
