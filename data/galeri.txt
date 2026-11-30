@@ -52,3 +52,8 @@ judul: Bias Dt-Td
 album: Acara Sekolah
 foto: bias-2nsr.png
 tanggal: 2026-11-05
+---
+judul: Semarak 17an
+album: Acara Sekolah
+foto: semarak.png
+tanggal: 2026-08-17
