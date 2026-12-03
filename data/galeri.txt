@@ -83,12 +83,12 @@ album: Acara Sekolah
 foto: avika-3.jpg
 tanggal: 2024-09-13
 ---
-judul: AVIKA | Juara 1 FTBI Cabang Nulis Cerkak
+judul: AVIKA Juara 1 FTBI Cabang Nulis Cerkak
 album: Acara Sekolah
 foto: avk-1.jpeg
 tanggal: 2026-12-03
 ---
-judul: AKBAR | Juara 3 FTBI Cabang Nulis & Membaca Aksara Jawa
+judul: AKBAR Juara 3 FTBI Cabang Nulis & Membaca Aksara Jawa
 album: Acara Sekolah
 foto: akb-2.jpeg
 tanggal: 2026-12-03
