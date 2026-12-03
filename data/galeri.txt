@@ -97,3 +97,8 @@ judul: AVIKA Juara 1 MAPSI Cabang Seni Kaligrafi
 album: Acara Sekolah
 foto: avk-mpsi.jpeg
 tanggal: 2026-12-03
+---
+judul: FYA Juara 1 Menulis Cerita FLS3N 2026
+album: Acara Sekolah
+foto: fya-1.jpeg
+tanggal: 2026-12-03
