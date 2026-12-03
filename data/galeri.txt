@@ -72,3 +72,8 @@ judul: Perpustakaan Keliling Pemda Klaten
 album: Acara Sekolah
 foto: perpus-3nov.png
 tanggal: 2026-11-03
+---
+judul: Upacara Hari Anak Nasional
+album: Acara Sekolah
+foto: han-2026.jpeg
+tanggal: 2026-07-23
