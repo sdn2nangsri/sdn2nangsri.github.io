@@ -77,3 +77,8 @@ judul: Upacara Hari Anak Nasional
 album: Acara Sekolah
 foto: han-2026.jpeg
 tanggal: 2026-07-23
+---
+judul: Juara 3 Festival Anti Korupsi
+album: Acara Sekolah
+foto: avika-3.jpg
+tanggal: 2024-09-13
