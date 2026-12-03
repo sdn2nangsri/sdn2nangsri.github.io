@@ -102,3 +102,8 @@ judul: FYA Juara 1 Menulis Cerita FLS3N 2026
 album: Acara Sekolah
 foto: fya-1.jpeg
 tanggal: 2026-12-03
+---
+judul: KAELA Juara 1 Cabor Atletik Nomor Lari 60 m
+album: Acara Sekolah
+foto: kaela-popda.jpeg
+tanggal: 2026-12-03
