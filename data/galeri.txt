@@ -92,3 +92,8 @@ judul: AKBAR Juara 3 FTBI Cabang Nulis & Membaca Aksara Jawa
 album: Acara Sekolah
 foto: akb-2.jpeg
 tanggal: 2026-12-03
+---
+judul: AVIKA Juara 1 MAPSI Cabang Seni Kaligrafi
+album: Acara Sekolah
+foto: avk-mpsi.jpeg
+tanggal: 2026-12-03
